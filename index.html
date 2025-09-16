@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXE - Premium Fashion E-Commerce</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="#" class="logo">FASHION</a>
+            <div class="nav-links">
+                <a href="#" class="nav-link">Home</a>
+                <a href="#products" class="nav-link">Shop</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-icons">
+                <button class="search-btn premium-btn">
+                    <i class="fas fa-search"></i>
+                </button>
+                <button id="cart-btn" class="cart-btn premium-btn">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="menu-btn premium-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Cart Drawer -->
+    <div class="cart-drawer">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3>Your Cart</h3>
+                <button id="close-cart" class="close-cart premium-btn">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div id="cart-items" class="cart-items">
+                <div class="empty-cart">Your cart is empty</div>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-subtotal">
+                    <span>Subtotal:</span>
+                    <span id="cart-subtotal">$0.00</span>
+                </div>
+                <div class="cart-shipping">
+                    <span>Shipping:</span>
+                    <span>$5.00</span>
+                </div>
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cart-total">$0.00</span>
+                </div>
+                <button id="checkout-btn" class="checkout-btn premium-btn">
+                    Proceed to Checkout
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Premium Fashion Collection</h1>
+            <p>Discover timeless elegance and contemporary style</p>
+            <a href="#products" class="shop-now premium-btn">Shop Now</a>
+        </div>
+    </section>
+    
+    <!-- Featured Products -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2>Featured Products</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="images/HermèsBirkinBag.jpg" alt="Minimalist black leather watch with silver accents on wood background" class="product-img">
+                        <button class="add-to-cart premium-btn" data-id="1" data-name="Classic Leather Watch" data-price="129.99" data-image="images/HermèsBirkinBag.jpg">
+                            Add to Cart
+                        </button>
+                    </div>
+                    <div class="product-details">
+                        <h3>Hermès Birkin Bag</h3>
+                        <p>A symbol of ultimate exclusivity, handcrafted with premium materials like crocodile or Togo leather.</p>
+                        <p class="product-price">$10,000</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="images/RolexDaytonaCosmograph.jpg" alt="White cotton t-shirt with minimalist typography design" class="product-img">
+                        <button class="add-to-cart premium-btn" data-id="2" data-name="Essential Cotton Tee" data-price="29.99" data-image="images/RolexDaytonaCosmograph.jpg">
+                            Add to Cart
+                        </button>
+                    </div>
+                    <div class="product-details">
+                        <h3>Rolex Daytona Cosmograph</h3>
+                        <p>A pinnacle of luxury watchmaking, known for precision and iconic design.</p>
+                        <p class="product-price">$500,000</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="images/Chanel2.55QuiltedHandbag.jpg" alt="Modern white ceramic vase with geometric patterns" class="product-img">
+                        <button class="add-to-cart premium-btn" data-id="3" data-name="Ceramic Vase" data-price="59.99" data-image="images/Chanel2.55QuiltedHandbag.jpg">
+                            Add to Cart
+                        </button>
+                    </div>
+                    <div class="product-details">
+                        <h3>Chanel 2.55 Quilted Handbag</h3>
+                        <p>A timeless fashion icon, blending elegance and functionality.</p>
+                        <p class="product-price">$10,000</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="images/LouisVuittonSpeedyMonogramBag.jpg" alt="Black leather backpack with gold zippers on marble background" class="product-img">
+                        <button class="add-to-cart premium-btn" data-id="4" data-name="Leather Backpack" data-price="199.99" data-image="images/LouisVuittonSpeedyMonogramBag.jpg">
+                            Add to Cart
+                        </button>
+                    </div>
+                    <div class="product-details">
+                        <h3>Louis Vuitton Speedy Monogram Bag</h3>
+                        <p>Iconic for its monogram canvas and versatility.</p>
+                        <p class="product-price">$3000</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="images/CartierLoveBracelet.jpg" alt="Black leather backpack with gold zippers on marble background" class="product-img">
+                        <button class="add-to-cart premium-btn" data-id="4" data-name="Leather Backpack" data-price="199.99" data-image="images/CartierLoveBracelet.jpg">
+                            Add to Cart
+                        </button>
+                    </div>
+                    <div class="product-details">
+                        <h3>Cartier Love Bracelet</h3>
+                        <p>A jewelry icon symbolizing exclusivity, crafted in gold or platinum with diamonds.</p>
+                        <p class="product-price">$7000</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="images/MiuMiuxNewBalanceSneakers.jpg" alt="Black leather backpack with gold zippers on marble background" class="product-img">
+                        <button class="add-to-cart premium-btn" data-id="4" data-name="Leather Backpack" data-price="199.99" data-image="images/MiuMiuxNewBalanceSneakers.jpg">
+                            Add to Cart
+                        </button>
+                    </div>
+                    <div class="product-details">
+                        <h3>Miu Miu x New Balance Sneakers</h3>
+                        <p>A 2024 standout, these sneakers fuse high-end fashion with streetwear practicality.</p>
+                        <p class="product-price">$1500</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="images/AlaïaLeTeckelBag.jpg" alt="Black leather backpack with gold zippers on marble background" class="product-img">
+                        <button class="add-to-cart premium-btn" data-id="4" data-name="Leather Backpack" data-price="199.99" data-image="images/AlaïaLeTeckelBag.jpg">
+                            Add to Cart
+                        </button>
+                    </div>
+                    <div class="product-details">
+                        <h3>Alaïa Le Teckel Bag</h3>
+                        <p>A cult favorite in 2024, this structured handbag is prized for its directional design.</p>
+                        <p class="product-price">$4000</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="images/GucciDionysusBag.jpg" alt="Black leather backpack with gold zippers on marble background" class="product-img">
+                        <button class="add-to-cart premium-btn" data-id="4" data-name="Leather Backpack" data-price="199.99" data-image="images/GucciDionysusBag.jpg">
+                            Add to Cart
+                        </button>
+                    </div>
+                    <div class="product-details">
+                        <h3>Gucci Dionysus Bag</h3>
+                        <p>Known for its bold design and sustainable materials.</p>
+                        <p class="product-price">$5000</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="images/DiorLadyDiorHandbag.jpg" alt="Black leather backpack with gold zippers on marble background" class="product-img">
+                        <button class="add-to-cart premium-btn" data-id="4" data-name="Leather Backpack" data-price="199.99" data-image="images/DiorLadyDiorHandbag.jpg">
+                            Add to Cart
+                        </button>
+                    </div>
+                    <div class="product-details">
+                        <h3>Dior Lady Dior Handbag</h3>
+                        <p>A feminine classic, revered for its couture heritage and association with figures like Princess Diana.</p>
+                        <p class="product-price">$7000</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="images/PatekPhilippeGrandComplicationsWatch.jpg" alt="Black leather backpack with gold zippers on marble background" class="product-img">
+                        <button class="add-to-cart premium-btn" data-id="4" data-name="Leather Backpack" data-price="199.99" data-image="images/PatekPhilippeGrandComplicationsWatch.jpg">
+                            Add to Cart
+                        </button>
+                    </div>
+                    <div class="product-details">
+                        <h3>Patek Philippe Grand Complications Watch</h3>
+                        <p>A masterpiece of horology, combining intricate mechanisms like perpetual calendars.</p>
+                        <p class="product-price">$100,000</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="images/GraffHallucinationWatch.jpg" class="product-img">
+                        <button class="add-to-cart premium-btn" data-id="4" data-name="Graff Hallucination Watch" data-price="199.99" data-image="images/GraffHallucinationWatch.jpg">
+                            Add to Cart
+                        </button>
+                    </div>
+                    <div class="product-details">
+                        <h3>Graff Hallucination Watch</h3>
+                        <p>A dazzling jewelry watch encrusted with over 110 carats of rare colored diamonds.</p>
+                        <p class="product-price">$55 Million</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-img-container">
+                        <img src="images/BottegaVenetaAndiamoBag.jpg" class="product-img">
+                        <button class="add-to-cart premium-btn" data-id="4" data-name="Bottega Veneta Andiamo Bag" data-price="199.99" data-image="images/BottegaVenetaAndiamoBag.jpg">
+                            Add to Cart
+                        </button>
+                    </div>
+                    <div class="product-details">
+                        <h3>Bottega Veneta Andiamo Bag</h3>
+                        <p>A 2024 breakout, this handwoven leather bag is prized for its minimalist elegance and craftsmanship.</p>
+                        <p class="product-price">$8000</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-frame">
+                        <img src="images/ourheritage.png" alt="Modern retail store interior with minimalist decor and well-organized product displays" class="about-img">
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h2 class="premium-heading">Our Heritage</h2>
+                    <p class="premium-text">Established in 2018, LUXE was born from a vision to redefine luxury in fashion and lifestyle. Our curated collections embody the essence of timeless elegance, crafted with unparalleled precision and sustainable practices. Each piece reflects our commitment to quality, inspired by the sophistication of iconic design.</p>
+                    <p class="premium-text">LUXE is more than a brand—it's a celebration of artistry and innovation. We partner with master artisans to bring you products that blend contemporary style with enduring craftsmanship, ensuring every item tells a story of excellence.</p>
+                    <button class="learn-more premium-btn">Discover More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Checkout Modal -->
+    <div id="checkout-modal" class="checkout-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Secure Checkout</h3>
+                <button id="close-checkout" class="close-checkout premium-btn">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="checkout-steps">
+                    <div id="step1" class="checkout-step active">
+                        <h4>Shipping Information</h4>
+                        <form class="checkout-form">
+                            <div class="form-grid">
+                                <div>
+                                    <label>First Name*</label>
+                                    <input type="text" class="form-control premium-input" required>
+                                </div>
+                                <div>
+                                    <label>Last Name*</label>
+                                    <input type="text" class="form-control premium-input" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Email*</label>
+                                <input type="email" class="form-control premium-input" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Address*</label>
+                                <input type="text" class="form-control premium-input" required>
+                            </div>
+                            <div class="form-grid-three">
+                                <div>
+                                    <label>City*</label>
+                                    <input type="text" class="form-control premium-input" required>
+                                </div>
+                                <div>
+                                    <label>State/Province*</label>
+                                    <input type="text" class="form-control premium-input" required>
+                                </div>
+                                <div>
+                                    <label>Postal Code*</label>
+                                    <input type="text" class="form-control premium-input" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Country*</label>
+                                <select class="form-control premium-input" required>
+                                    <option value="">Select Country</option>
+                                    <option>United States</option>
+                                    <option>Canada</option>
+                                    <option>United Kingdom</option>
+                                    <option>Australia</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Phone Number</label>
+                                <input type="tel" class="form-control premium-input">
+                            </div>
+                            <div class="form-actions">
+                                <button type="button" id="step1-next" class="next-btn premium-btn">Continue to Payment</button>
+                            </div>
+                        </form>
+                    </div>
+                    <div id="step2" class="checkout-step">
+                        <h4>Payment Information</h4>
+                        <form class="checkout-form">
+                            <div class="form-group">
+                                <label>Card Number</label>
+                                <input type="text" class="form-control premium-input" placeholder="1234 5678 9012 3456" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Name on Card</label>
+                                <input type="text" class="form-control premium-input" required>
+                            </div>
+                            <div class="form-grid-three">
+                                <div>
+                                    <label>Expiry Month</label>
+                                    <select class="form-control premium-input" required>
+                                        <option value="">MM</option>
+                                        <option>01</option>
+                                        <option>02</option>
+                                        <option>03</option>
+                                        <option>04</option>
+                                        <option>05</option>
+                                        <option>06</option>
+                                        <option>07</option>
+                                        <option>08</option>
+                                        <option>09</option>
+                                        <option>10</option>
+                                        <option>11</option>
+                                        <option>12</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label>Expiry Year*</label>
+                                    <select class="form-control premium-input" required>
+                                        <option value="">YYYY</option>
+                                        <option>2025</option>
+                                        <option>2026</option>
+                                        <option>2027</option>
+                                        <option>2028</option>
+                                        <option>2029</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label>CVV*</label>
+                                    <input type="text" class="form-control premium-input" placeholder="123" required>
+                                </div>
+                            </div>
+                            <div class="form-actions">
+                                <button type="button" id="step2-back" class="back-btn premium-btn">
+                                    <i class="fas fa-arrow-left"></i> Back to Shipping
+                                </button>
+                                <button type="button" id="step2-next" class="next-btn premium-btn">
+                                    Review Order
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                    <div id="step3" class="checkout-step">
+                        <h4>Review Your Order</h4>
+                        <div class="review-section">
+                            <h5>Shipping Information</h5>
+                            <p id="review-name">John Doe</p>
+                            <p id="review-address">123 Main St, Apt 4B</p>
+                            <p id="review-city-state">New York, NY 10001</p>
+                            <p id="review-country">United States</p>
+                        </div>
+                        <div class="review-section">
+                            <h5>Payment Method</h5>
+                            <p id="review-card">VISA ending in 4242</p>
+                            <p id="review-expiry">Expires 05/2025</p>
+                        </div>
+                        <div class="review-section">
+                            <h5>Order Summary</h5>
+                            <div id="review-items"></div>
+                            <div class="review-totals">
+                                <div>
+                                    <span>Subtotal:</span>
+                                    <span id="review-subtotal">$129.99</span>
+                                </div>
+                                <div>
+                                    <span>Shipping:</span>
+                                    <span>$5.00</span>
+                                </div>
+                                <div class="total">
+                                    <span>Total:</span>
+                                    <span id="review-total">$134.99</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-actions">
+                            <button type="button" id="step3-back" class="back-btn premium-btn">
+                                <i class="fas fa-arrow-left"></i> Edit Payment
+                            </button>
+                            <button type="button" id="place-order" class="place-order premium-btn">
+                                Place Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="order-summary">
+                    <h4>Order Summary</h4>
+                    <div id="summary-items"></div>
+                    <div class="summary-totals">
+                        <div>
+                            <span>Subtotal:</span>
+                            <span id="summary-subtotal">$0.00</span>
+                        </div>
+                        <div>
+                            <span>Shipping:</span>
+                            <span>$5.00</span>
+                        </div>
+                        <div class="total">
+                            <span>Total:</span>
+                            <span id="summary-total">$0.00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="premium-heading">Connect With Us</h2>
+            <p class="premium-text contact-subheading">Experience unparalleled service. Reach out to our dedicated team for any inquiries.</p>
+            <form id="contact-form" class="contact-form premium-form">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Name*</label>
+                        <input type="text" required class="form-control premium-input">
+                    </div>
+                    <div class="form-group">
+                        <label>Email*</label>
+                        <input type="email" required class="form-control premium-input">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Subject</label>
+                    <input type="text" class="form-control premium-input">
+                </div>
+                <div class="form-group">
+                    <label>Message*</label>
+                    <textarea rows="6" required class="form-control premium-input"></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="submit-btn premium-btn">Send Message</button>
+                </div>
+            </form>
+        </div>
+    </section>
+    
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Subscribe to Our Newsletter</h2>
+            <p>Get the latest updates on new products and promotions</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Your email address" class="email-input premium-input">
+                <button type="submit" class="subscribe-btn premium-btn">Subscribe</button>
+            </form>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>LUXE</h3>
+                    <p>Premium fashion and lifestyle products curated with care.</p>
+                </div>
+                <div>
+                    <h4>Shop</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">All Products</a></li>
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Best Sellers</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Help</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                    <p>© 2023 FASHION. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+    <script src="https://kit.fontawesome.com/36270fd98b.js" crossorigin="anonymous"></script>
+</body>
+</html>
